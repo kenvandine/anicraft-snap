@@ -1,7 +1,7 @@
 name: anicraft
 title: AniCraft
 base: core26
-version: '0.3.0'
+version: '0.4.0'
 summary: 2D vector animation studio
 description: |
   AniCraft is an open-source, native 2D animation studio for drawing and animating vector art on a timeline.
